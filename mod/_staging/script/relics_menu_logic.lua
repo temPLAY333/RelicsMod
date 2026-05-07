@@ -1,0 +1,2 @@
+-- TODO: Add logic hooks for relic fusion.
+-- This file is a placeholder for the scripts that will be compiled into the game format.

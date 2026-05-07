@@ -1,0 +1,14 @@
+TODO: Add text entries for the relics fusion menu.
+
+Example labels:
+- Fusionar Runas
+- Seleccionar Reliquias Fuente
+- Seleccionar Reliquia Resultado
+- Seleccionar Efectos
+- Confirmar Pago (Murk)
+- Costo Total
+- Mismo Color y Tipo Requerido
+- No mezclar DeepOfNight con normales
+- Recargo DeepOfNight
+- Murk insuficiente
+- Combinacion de efectos invalida

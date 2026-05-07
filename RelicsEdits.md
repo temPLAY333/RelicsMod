@@ -90,28 +90,33 @@ Ambos planes requieren que la interfaz de edición esté dentro del juego. A med
 Esta sección se irá ampliando con ejemplos y flujos de trabajo concretos a medida que se avance en la investigación y pruebas.
 ## ¿Qué son las reliquias?
 
-Las reliquias son objetos que otorgan efectos pasivos a los personajes. Pueden encontrarse, equiparse y, en este proyecto, editarse mediante un menú in-game a cambio de la moneda del juego.
+Las reliquias son objetos que otorgan efectos pasivos a los personajes. Pueden encontrarse, equiparse y, en este proyecto, fusionarse mediante un menu in-game a cambio de runas.
 
-## Reglas de edición
+## Reglas de fusion
 
-- Solo se pueden editar reliquias que no sean exclusivas de personajes o jefes.
-- No se pueden crear ni editar reliquias con efectos únicos reservados para reliquias de personajes o jefes.
-- Las reliquias "ilegales" son aquellas que otorgan efectos únicos, imposibles de obtener legítimamente, o que contienen el mismo efecto repetido.
-- El menú debe validar que la reliquia seleccionada sea editable antes de permitir cambios.
+- Solo se pueden fusionar reliquias que no sean exclusivas de personajes o jefes.
+- No se pueden crear reliquias con efectos unicos reservados para reliquias de personajes o jefes.
+- Las reliquias "ilegales" son aquellas que otorgan efectos unicos, imposibles de obtener legitimamente, o que contienen el mismo efecto repetido.
+- El color no es editable; solo se permiten fuentes del mismo color y resultado del mismo color.
+- El tipo no es editable; solo se permiten fuentes del mismo tipo (normal o DeepOfNight).
+- Los curses no son editables; quedan ligados al efecto positivo (paquete efecto-curses).
+- El orden final de efectos se corrige automaticamente para cumplir la legalidad.
+- El menu debe validar que la reliquia resultante sea legal antes de aplicar cambios.
 
 ## Criterios para reliquias ilegales/no editables
 
 - Efectos de estado únicos (solo disponibles en personajes o jefes).
 - Reliquias que alteran el sistema de guardado o progresión de forma no prevista.
 - Reliquias que otorgan ventajas injustas o rompen el juego online.
+- Reliquias unicas compradas en "Small Jar Bazaar" o "Collector Signboard" (segun Save Editor).
 
-## Ejemplo de flujo de edición
+## Ejemplo de flujo de fusion
 
-1. El jugador abre el menú de edición de reliquias dentro del juego.
-2. Selecciona una reliquia editable de su inventario.
-3. El menú muestra las opciones de edición válidas (según reglas anteriores).
-4. El jugador paga la moneda del juego para aplicar el cambio.
-5. El sistema valida y aplica la edición.
+1. El jugador abre el menu de fusion de reliquias dentro del juego.
+2. Selecciona multiples reliquias fuente del mismo color.
+3. El menu muestra los efectos disponibles segun las reliquias fuente.
+4. El jugador paga runas para aplicar la fusion.
+5. El sistema valida y aplica la fusion.
 
 ---
 

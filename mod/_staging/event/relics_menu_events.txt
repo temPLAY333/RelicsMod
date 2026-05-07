@@ -1,0 +1,12 @@
+TODO: Add event logic to open the relic fusion menu and apply changes.
+
+Event flow (high level):
+1) Open relic fusion menu from Collector SignBoard (hub, post-endgame unlock)
+2) Select 1-3 source relics (same color and same type: normal or DeepOfNight)
+3) Build a pool of effects from selected relics
+4) Choose target relic + effects (same color and type)
+5) Lock curses to the chosen positive effects (no manual selection)
+6) Compute Murk cost (base + sum(source_effects) * per_source_effect, deep multiplier if type is DeepOfNight)
+7) Auto-sort effects to a valid order
+8) Validate with RelicChecker rules (see documentation)
+9) Apply changes, consume sources, and charge Murk

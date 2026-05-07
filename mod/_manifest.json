@@ -1,0 +1,49 @@
+{
+  "copy_from_game": [
+    {
+      "src": "msg/common/menu.msgbnd.dcx",
+      "dst": "msg/common/menu.msgbnd.dcx",
+      "why": "Menu text bundle for new menu entries"
+    },
+    {
+      "src": "msg/engus/menu.msgbnd.dcx",
+      "dst": "msg/engus/menu.msgbnd.dcx",
+      "why": "English menu text bundle (if present)"
+    },
+    {
+      "src": "msg/engus/item.msgbnd.dcx",
+      "dst": "msg/engus/item.msgbnd.dcx",
+      "why": "Item texts for relics and effects"
+    },
+    {
+      "src": "event/common_func.emevd.dcx",
+      "dst": "event/common_func.emevd.dcx",
+      "why": "Common event hooks (menu trigger)"
+    },
+    {
+      "src": "script/talk/m60_00_00_00.talkesdbnd.dcx",
+      "dst": "script/talk/m60_00_00_00.talkesdbnd.dcx",
+      "why": "Talk menu hooks for NPC or trigger"
+    },
+    {
+      "src": "script/talk/m10_00_00_00.talkesdbnd.dcx",
+      "dst": "script/talk/m10_00_00_00.talkesdbnd.dcx",
+      "why": "Hub talk menus (Collector SignBoard candidate)"
+    },
+    {
+      "src": "script/talk/m00_00_00_00.talkesdbnd.dcx",
+      "dst": "script/talk/m00_00_00_00.talkesdbnd.dcx",
+      "why": "Shared talk menus (fallback for Collector SignBoard)"
+    },
+    {
+      "src": "event/m10_00_00_00.emevd.dcx",
+      "dst": "event/m10_00_00_00.emevd.dcx",
+      "why": "Hub events (Collector SignBoard candidate)"
+    }
+  ],
+  "notes": [
+    "Use --copy-base to copy base files from the game install.",
+    "Edit the copies with Yabber / DSMapStudio / MsgEditor before packing.",
+    "Place the mod folder in Mod Engine 3 and enable the profile."
+  ]
+}

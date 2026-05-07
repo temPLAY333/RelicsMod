@@ -1,0 +1,6 @@
+TODO: Define UI layout entries for the relics fusion menu.
+
+Suggested targets:
+- Add a menu entry "Fusionar Runas" to the Collector SignBoard market submenu.
+- Point the menu entry to a new layout file.
+- Bind button actions to the event hook that opens the relic fusion flow.
