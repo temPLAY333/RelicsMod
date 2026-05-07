@@ -1,0 +1,12 @@
+ERNMODS.*
+*.log
+*.tmp
+*.bak
+.DS_Store
+node_modules/
+MMV-*
+Me3_*
+me3
+ELDEN RING NIGHTREIGN
+Elden-Ring-Nightreign-*
+tools/*
